@@ -1,3 +1,4 @@
 /target
 /build_docs
 Cargo.lock
+.DS_Store
