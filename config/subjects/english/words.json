@@ -1,0 +1,53 @@
+[
+  {
+    "type": "word_selection",
+    "word": "treat",
+    "word_explanation": {
+      "noun": ["款待"],
+      "transitive verb": [
+        "对待",
+        "把……看作",
+        "款待",
+        "（利用化学物质）处理"
+      ]
+    }
+  },
+  {
+    "type": "word_selection",
+    "word": "curious",
+    "word_explanation": {
+      "adjective": ["好奇的", "求知欲强的"]
+    }
+  },
+  {
+    "type": "word_selection",
+    "word": "maintain",
+    "word_explanation": {
+      "transitive verb": ["维持", "维修", "坚持认为"]
+    }
+  },
+  {
+    "type": "word_selection",
+    "word": "schedule",
+    "word_explanation": {
+      "noun": ["日程安排", "时刻表"],
+      "transitive verb": ["安排", "预定"]
+    }
+  },
+  {
+    "type": "word_selection",
+    "word": "benefit",
+    "word_explanation": {
+      "noun": ["好处", "利益"],
+      "transitive verb": ["使受益"],
+      "intransitive verb": ["受益"]
+    }
+  },
+  {
+    "type": "word_selection",
+    "word": "perspective",
+    "word_explanation": {
+      "noun": ["视角", "观点", "透视法"]
+    }
+  }
+]
